@@ -1,0 +1,30 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Synth BP",
+    "description": "Synth Behavior Pack",
+    "uuid": "e4a91c72-8b35-4f06-a2d9-7c51e3b84620",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 20, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "a72d5e91-3c84-4b16-9f20-6e8a1d43c750",
+      "version": [1, 0, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "entry": "scripts/main.js",
+      "uuid": "b83e6f02-4d95-4c27-a130-7f9b2e54d861",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.9.0"
+    }
+  ]
+}
