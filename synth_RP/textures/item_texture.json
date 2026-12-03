@@ -1,0 +1,8 @@
+{
+  "resource_pack_name": "synth_rp",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "synth_food": { "textures": "textures/items/synth_food" },
+    "synth_sword": { "textures": "textures/items/synth_sword" }
+  }
+}
