@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Synth RP",
+    "description": "Synth Resource Pack",
+    "uuid": "a7f3c921-8d42-4e6b-9a15-2c7d8f0b3e61",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 20, 0]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "b9e2d614-3f85-47a1-8c29-6d0f4e7b5a32",
+      "version": [1, 0, 0]
+    }
+  ]
+}
